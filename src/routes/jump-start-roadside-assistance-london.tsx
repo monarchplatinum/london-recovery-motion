@@ -172,8 +172,12 @@ function Page() {
             tested fine in summer gives up on the first cold morning.
           </p>
           <p>
-            If yours has gone flat once with no obvious cause, get it tested rather than
-            waiting for the second time — which, in our experience, tends to arrive at the
+            Not sure it is the battery at all? Our guide to{" "}
+            <Link to="/blog/car-wont-start" className="text-primary hover:underline">
+              what to check when a car won&rsquo;t start
+            </Link>{" "}
+            explains what each noise usually means. If yours has gone flat once with no
+            obvious cause, get it tested rather than waiting for the second time — which, in our experience, tends to arrive at the
             least convenient hour. A battery is cheaper than a recovery.
           </p>
         </section>

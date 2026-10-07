@@ -93,3 +93,38 @@ export function organizationSchema() {
   if (siteConfig.social.length) base['sameAs'] = siteConfig.social;
   return base;
 }
+
+/**
+ * BlogPosting for an advice article. The author is the business itself: the
+ * owner has not supplied a name, so no person is credited.
+ */
+export function articleSchema({
+  headline,
+  description,
+  path,
+  image,
+  published,
+  updated,
+}: {
+  headline: string;
+  description: string;
+  path: string;
+  image: string;
+  published: string;
+  updated?: string | undefined;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline,
+    description,
+    image: absoluteUrl(image),
+    datePublished: published,
+    dateModified: updated ?? published,
+    mainEntityOfPage: absoluteUrl(path),
+    url: absoluteUrl(path),
+    inLanguage: "en-GB",
+    author: { "@id": absoluteUrl("/#organization") },
+    publisher: { "@id": absoluteUrl("/#organization") },
+  };
+}

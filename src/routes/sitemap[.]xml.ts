@@ -38,6 +38,8 @@ const entries: SitemapEntry[] = [
   { path: "/vehicle-recovery-north-london", changefreq: "monthly", priority: "0.7" },
   { path: "/vehicle-recovery-south-london", changefreq: "monthly", priority: "0.7" },
   { path: "/vehicle-recovery-west-london", changefreq: "monthly", priority: "0.7" },
+  { path: "/blog", lastmod: "2026-10-07", changefreq: "weekly", priority: "0.6" },
+  { path: "/blog/car-wont-start", lastmod: "2026-10-07", changefreq: "monthly", priority: "0.6" },
   { path: "/about", changefreq: "yearly", priority: "0.5" },
   { path: "/contact", changefreq: "yearly", priority: "0.8" },
   { path: "/privacy-policy", changefreq: "yearly", priority: "0.2" },
