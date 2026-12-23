@@ -108,6 +108,9 @@ export const waMessages = {
     "Hi MPG Recovery, I'd like a vehicle transport quote.\n\nCollection postcode:\nDelivery postcode:\nVehicle:\nWhen required:",
   breakdown:
     "Hi MPG Recovery, my vehicle has broken down.\n\nLocation:\nVehicle:\nDoes it run:\nKeys available:",
+  /** Used by the "car won't start" article, so its enquiries are recognisable. */
+  wontStart:
+    "Hi MPG Recovery, my car won't start.\n\nLocation:\nVehicle:\nWhat happens when I try to start it:\nWhere it needs to go if it can't be started:",
   accident:
     "Hi MPG Recovery, my vehicle needs moving following an accident.\n\nLocation:\nVehicle:\nIs the vehicle drivable:",
   recovery:

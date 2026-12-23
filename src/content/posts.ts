@@ -23,10 +23,10 @@ export type Post = {
 export const posts: Post[] = [
   {
     slug: "car-wont-start",
-    title: "Car Won't Start? What to Check Before You Call for Help",
+    title: "Car Won't Start in London? What to Check and Who to Call",
     excerpt:
-      "Clicking, slow cranking or nothing at all: what each sign usually points to, the checks you can make safely, and when a jump start will not help.",
-    published: "2026-10-07",
+      "Clicking, slow cranking or nothing at all: what each sign usually points to, what to do when it won't jump start, and who to call in London.",
+    published: "2026-12-23",
     image: {
       src: carWontStartImg,
       alt: "A white saloon strapped onto the MPG Recovery tilt-and-slide truck at dusk",
